@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "subject": "chemistry",
+  "questions": [
+    {
+      "id": "chem_001",
+      "subject": "chemistry",
+      "topic": "Atomic Structure",
+      "year": 2023,
+      "question": "Which element has atomic number 1?",
+      "options": ["Helium", "Carbon", "Hydrogen", "Oxygen"],
+      "answer": "Hydrogen",
+      "explanation": "Hydrogen (H) is the first element on the periodic table with atomic number 1, meaning it has 1 proton in its nucleus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_002",
+      "subject": "chemistry",
+      "topic": "Bonding",
+      "year": 2023,
+      "question": "What type of bond holds NaCl together?",
+      "options": ["Covalent bond", "Metallic bond", "Hydrogen bond", "Ionic bond"],
+      "answer": "Ionic bond",
+      "explanation": "NaCl is formed by an ionic bond. Sodium (Na) donates one electron to Chlorine (Cl), forming Na⁺ and Cl⁻ ions which are held together by electrostatic attraction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_003",
+      "subject": "chemistry",
+      "topic": "Acids, Bases & Salts",
+      "year": 2022,
+      "question": "What is the pH of a neutral solution at 25°C?",
+      "options": ["0", "5", "7", "14"],
+      "answer": "7",
+      "explanation": "A neutral solution (like pure water) has equal concentrations of H⁺ and OH⁻ ions, giving a pH of exactly 7 at 25°C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_004",
+      "subject": "chemistry",
+      "topic": "Redox Reactions",
+      "year": 2022,
+      "question": "The rusting of iron is an example of which type of reaction?",
+      "options": ["Reduction only", "Neutralization", "Oxidation", "Decomposition"],
+      "answer": "Oxidation",
+      "explanation": "Rusting involves iron reacting with oxygen and water. Iron loses electrons (is oxidized) to form iron oxide (Fe₂O₃), which is rust.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_005",
+      "subject": "chemistry",
+      "topic": "Mole Concept",
+      "year": 2021,
+      "question": "Avogadro's number is approximately:",
+      "options": ["3.14 × 10²³", "6.02 × 10²³", "1.6 × 10⁻¹⁹", "9.8 × 10²⁴"],
+      "answer": "6.02 × 10²³",
+      "explanation": "Avogadro's number (6.02 × 10²³) is the number of particles (atoms, molecules, or ions) in one mole of any substance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_006",
+      "subject": "chemistry",
+      "topic": "Periodic Table",
+      "year": 2023,
+      "question": "Which of the following is a noble gas?",
+      "options": ["Nitrogen", "Fluorine", "Oxygen", "Argon"],
+      "answer": "Argon",
+      "explanation": "Argon (Ar) belongs to Group 18 — the noble gases. They have complete valence shells and are very unreactive under normal conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_007",
+      "subject": "chemistry",
+      "topic": "Acids, Bases & Salts",
+      "year": 2022,
+      "question": "Which gas is produced when an acid reacts with a carbonate?",
+      "options": ["Hydrogen", "Oxygen", "Nitrogen", "Carbon dioxide"],
+      "answer": "Carbon dioxide",
+      "explanation": "Acid + Carbonate → Salt + Water + Carbon dioxide (CO₂). For example: HCl + Na₂CO₃ → NaCl + H₂O + CO₂.",
+      "difficulty": "easy"
+    }
+  ]
+}

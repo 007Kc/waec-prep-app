@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "subject": "economics",
+  "questions": [
+    {
+      "id": "eco_001",
+      "subject": "economics",
+      "topic": "Basic Concepts",
+      "year": 2023,
+      "question": "What does GDP stand for?",
+      "options": ["General Domestic Product", "Gross Development Plan", "Gross Domestic Product", "General Development Product"],
+      "answer": "Gross Domestic Product",
+      "explanation": "GDP (Gross Domestic Product) is the total monetary value of all goods and services produced within a country in a specific period, usually a year.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eco_002",
+      "subject": "economics",
+      "topic": "Demand & Supply",
+      "year": 2023,
+      "question": "When demand increases and supply remains constant, what happens to price?",
+      "options": ["Price falls", "Price stays the same", "Price rises", "Price fluctuates randomly"],
+      "answer": "Price rises",
+      "explanation": "According to the law of demand and supply: when demand increases with constant supply, there is a shortage, causing sellers to raise prices.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eco_003",
+      "subject": "economics",
+      "topic": "Economic Systems",
+      "year": 2022,
+      "question": "Nigeria operates which type of economic system?",
+      "options": ["Command economy", "Traditional economy", "Free market economy", "Mixed economy"],
+      "answer": "Mixed economy",
+      "explanation": "Nigeria operates a mixed economy — combining elements of a free market (private ownership, competition) and government intervention in key sectors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eco_004",
+      "subject": "economics",
+      "topic": "Inflation",
+      "year": 2022,
+      "question": "Inflation is defined as:",
+      "options": ["A fall in unemployment rate", "A sustained rise in the general price level", "An increase in government spending", "A decrease in money supply"],
+      "answer": "A sustained rise in the general price level",
+      "explanation": "Inflation is a sustained and general increase in the price level of goods and services in an economy, which reduces the purchasing power of money.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eco_005",
+      "subject": "economics",
+      "topic": "Basic Concepts",
+      "year": 2021,
+      "question": "Opportunity cost is best defined as:",
+      "options": ["The price of a good in the market", "The cost of producing a good", "The next best alternative foregone", "The tax charged on goods"],
+      "answer": "The next best alternative foregone",
+      "explanation": "Opportunity cost is the value of the best alternative you give up when you make a choice. It arises because resources are scarce and have alternative uses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eco_006",
+      "subject": "economics",
+      "topic": "Money & Banking",
+      "year": 2023,
+      "question": "The Central Bank of Nigeria is responsible for:",
+      "options": ["Collecting taxes", "Issuing currency and controlling money supply", "Building roads and infrastructure", "Importing goods"],
+      "answer": "Issuing currency and controlling money supply",
+      "explanation": "The Central Bank of Nigeria (CBN) is responsible for issuing currency, controlling monetary policy, managing foreign reserves, and regulating commercial banks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "eco_007",
+      "subject": "economics",
+      "topic": "Demand & Supply",
+      "year": 2022,
+      "question": "A demand curve slopes:",
+      "options": ["Upward from left to right", "Horizontally", "Vertically", "Downward from left to right"],
+      "answer": "Downward from left to right",
+      "explanation": "A demand curve slopes downward from left to right because of the law of demand: as price rises, quantity demanded falls, and vice versa.",
+      "difficulty": "easy"
+    }
+  ]
+}

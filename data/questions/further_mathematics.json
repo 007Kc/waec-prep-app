@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "subject": "further_mathematics",
+  "questions": [
+    {
+      "id": "further_mathematics_001",
+      "subject": "further_mathematics",
+      "topic": "General",
+      "year": 2023,
+      "question": "Sample question for further_mathematics — add your questions here.",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "answer": "Option A",
+      "explanation": "This is a placeholder. Replace with real WAEC-style questions.",
+      "difficulty": "easy"
+    }
+  ]
+}

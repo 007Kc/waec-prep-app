@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "subject": "biology",
+  "questions": [
+    {
+      "id": "bio_001",
+      "subject": "biology",
+      "topic": "Cell Biology",
+      "year": 2023,
+      "question": "Which organelle is known as the powerhouse of the cell?",
+      "options": ["Nucleus", "Ribosome", "Mitochondria", "Chloroplast"],
+      "answer": "Mitochondria",
+      "explanation": "Mitochondria produce ATP (energy) through cellular respiration. They are called the powerhouse because they supply energy for all cell activities.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_002",
+      "subject": "biology",
+      "topic": "Genetics",
+      "year": 2023,
+      "question": "What is the basic unit of heredity?",
+      "options": ["Cell", "Chromosome", "Gene", "DNA"],
+      "answer": "Gene",
+      "explanation": "Genes are segments of DNA that code for specific traits and are passed from parents to offspring. They are the fundamental units of heredity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_003",
+      "subject": "biology",
+      "topic": "Nutrition",
+      "year": 2022,
+      "question": "Which blood group is the universal donor?",
+      "options": ["A", "B", "AB", "O"],
+      "answer": "O",
+      "explanation": "Blood group O negative is the universal donor because it lacks A, B, and Rh antigens on red blood cells, making it compatible with all blood groups.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_004",
+      "subject": "biology",
+      "topic": "Photosynthesis",
+      "year": 2022,
+      "question": "Which gas is released as a by-product of photosynthesis?",
+      "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+      "answer": "Oxygen",
+      "explanation": "During photosynthesis, plants absorb CO₂ and water, using sunlight to produce glucose and release oxygen (O₂) as a by-product.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_005",
+      "subject": "biology",
+      "topic": "Human Biology",
+      "year": 2021,
+      "question": "How many chambers does the human heart have?",
+      "options": ["2", "3", "4", "5"],
+      "answer": "4",
+      "explanation": "The human heart has 4 chambers: right atrium, right ventricle, left atrium, and left ventricle. The right side pumps blood to the lungs; the left side pumps to the body.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_006",
+      "subject": "biology",
+      "topic": "Ecology",
+      "year": 2023,
+      "question": "What is the process by which nitrogen is converted to ammonia by bacteria?",
+      "options": ["Nitrification", "Denitrification", "Nitrogen fixation", "Ammonification"],
+      "answer": "Nitrogen fixation",
+      "explanation": "Nitrogen fixation is the process where bacteria (like Rhizobium) convert atmospheric nitrogen (N₂) into ammonia (NH₃) which plants can use.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_007",
+      "subject": "biology",
+      "topic": "Cell Biology",
+      "year": 2022,
+      "question": "Osmosis is the movement of water from a region of:",
+      "options": ["High solute concentration to low", "Low water potential to high water potential", "High water potential to low water potential", "High temperature to low temperature"],
+      "answer": "High water potential to low water potential",
+      "explanation": "Osmosis is the movement of water molecules through a semi-permeable membrane from a region of high water potential (dilute solution) to low water potential (concentrated solution).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_008",
+      "subject": "biology",
+      "topic": "Human Biology",
+      "year": 2021,
+      "question": "Which part of the brain controls balance and coordination?",
+      "options": ["Cerebrum", "Medulla oblongata", "Hypothalamus", "Cerebellum"],
+      "answer": "Cerebellum",
+      "explanation": "The cerebellum, located at the back of the brain, is responsible for coordinating voluntary movements, balance, and fine motor control.",
+      "difficulty": "medium"
+    }
+  ]
+}

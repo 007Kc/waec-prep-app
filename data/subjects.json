@@ -1,0 +1,18 @@
+[
+  { "id": "mathematics", "name": "Mathematics", "icon": "➗", "color": "#4F46E5" },
+  { "id": "english", "name": "English Language", "icon": "📝", "color": "#7C3AED" },
+  { "id": "biology", "name": "Biology", "icon": "🧬", "color": "#10B981" },
+  { "id": "chemistry", "name": "Chemistry", "icon": "⚗️", "color": "#F59E0B" },
+  { "id": "physics", "name": "Physics", "icon": "⚡", "color": "#3B82F6" },
+  { "id": "economics", "name": "Economics", "icon": "📊", "color": "#8B5CF6" },
+  { "id": "geography", "name": "Geography", "icon": "🌍", "color": "#14B8A6" },
+  { "id": "literature", "name": "Literature in English", "icon": "📖", "color": "#F97316" },
+  { "id": "agricultural_science", "name": "Agricultural Science", "icon": "🌱", "color": "#22C55E" },
+  { "id": "commerce", "name": "Commerce", "icon": "🏪", "color": "#EC4899" },
+  { "id": "crk", "name": "CRK", "icon": "✝️", "color": "#A78BFA" },
+  { "id": "financial_accounting", "name": "Financial Accounting", "icon": "💰", "color": "#06B6D4" },
+  { "id": "further_mathematics", "name": "Further Mathematics", "icon": "📐", "color": "#6366F1" },
+  { "id": "technical_drawing", "name": "Technical Drawing", "icon": "📏", "color": "#64748B" },
+  { "id": "visual_arts", "name": "Visual Arts", "icon": "🎨", "color": "#EF4444" },
+  { "id": "yoruba", "name": "Yoruba", "icon": "🗣️", "color": "#D97706" }
+]

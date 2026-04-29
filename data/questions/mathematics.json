@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "subject": "mathematics",
+  "questions": [
+    {
+      "id": "math_001",
+      "subject": "mathematics",
+      "topic": "Algebra",
+      "year": 2023,
+      "question": "Solve for x: 2x + 3 = 11",
+      "options": ["2", "3", "4", "5"],
+      "answer": "4",
+      "explanation": "Subtract 3 from both sides: 2x = 8. Then divide both sides by 2: x = 4.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_002",
+      "subject": "mathematics",
+      "topic": "Algebra",
+      "year": 2023,
+      "question": "Factorize completely: x² - 9",
+      "options": ["(x-3)(x-3)", "(x+3)(x+3)", "(x-3)(x+3)", "(x-9)(x+1)"],
+      "answer": "(x-3)(x+3)",
+      "explanation": "x² - 9 is a difference of two squares. Using the identity a² - b² = (a-b)(a+b), we get (x-3)(x+3).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_003",
+      "subject": "mathematics",
+      "topic": "Number & Numeration",
+      "year": 2022,
+      "question": "What is the LCM of 4, 6 and 9?",
+      "options": ["12", "18", "24", "36"],
+      "answer": "36",
+      "explanation": "Prime factors: 4=2², 6=2×3, 9=3². LCM = highest power of each prime = 2²×3² = 4×9 = 36.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_004",
+      "subject": "mathematics",
+      "topic": "Mensuration",
+      "year": 2022,
+      "question": "A circle has radius 7 cm. Find its area. (Take π = 22/7)",
+      "options": ["44 cm²", "154 cm²", "22 cm²", "308 cm²"],
+      "answer": "154 cm²",
+      "explanation": "Area = πr² = (22/7) × 7² = (22/7) × 49 = 22 × 7 = 154 cm².",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_005",
+      "subject": "mathematics",
+      "topic": "Statistics",
+      "year": 2021,
+      "question": "The mean of 4, 7, 10 and x is 8. Find x.",
+      "options": ["9", "10", "11", "13"],
+      "answer": "11",
+      "explanation": "(4 + 7 + 10 + x) / 4 = 8 → 21 + x = 32 → x = 11.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "math_006",
+      "subject": "mathematics",
+      "topic": "Algebra",
+      "year": 2021,
+      "question": "If 3x - 5 = 2x + 7, find x.",
+      "options": ["10", "11", "12", "13"],
+      "answer": "12",
+      "explanation": "3x - 2x = 7 + 5 → x = 12.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_007",
+      "subject": "mathematics",
+      "topic": "Indices & Logarithms",
+      "year": 2023,
+      "question": "Evaluate log₁₀ 1000",
+      "options": ["2", "3", "4", "10"],
+      "answer": "3",
+      "explanation": "log₁₀ 1000 = log₁₀ 10³ = 3. Because 10³ = 1000.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_008",
+      "subject": "mathematics",
+      "topic": "Commercial Arithmetic",
+      "year": 2022,
+      "question": "Find the simple interest on ₦5,000 at 4% per annum for 3 years.",
+      "options": ["₦400", "₦500", "₦600", "₦800"],
+      "answer": "₦600",
+      "explanation": "SI = (P × R × T) / 100 = (5000 × 4 × 3) / 100 = 60000 / 100 = ₦600.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_009",
+      "subject": "mathematics",
+      "topic": "Trigonometry",
+      "year": 2021,
+      "question": "In a right-angled triangle, if sin θ = 3/5, find cos θ.",
+      "options": ["3/4", "4/5", "4/3", "5/3"],
+      "answer": "4/5",
+      "explanation": "Using Pythagoras: if opposite=3 and hypotenuse=5, then adjacent=√(25-9)=4. cos θ = adjacent/hypotenuse = 4/5.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "math_010",
+      "subject": "mathematics",
+      "topic": "Sets",
+      "year": 2023,
+      "question": "If P = {1,2,3,4} and Q = {3,4,5,6}, find P∩Q.",
+      "options": ["{1,2,5,6}", "{3,4}", "{1,2,3,4,5,6}", "{1,2}"],
+      "answer": "{3,4}",
+      "explanation": "P∩Q (intersection) contains elements found in BOTH sets. Elements in both P and Q are 3 and 4, so P∩Q = {3,4}.",
+      "difficulty": "easy"
+    }
+  ]
+}

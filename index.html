@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<base href="./">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <meta name="theme-color" content="#4F46E5"/>
+  <meta name="description" content="Practice WAEC past questions offline. All subjects. Free."/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="WAEC Prep"/>
+  <title>WAEC PREP APP</title>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="public/icon-192.png"/>
+</head>
+<body>
+
+
+<!-- ═══════════════════════════════════════
+     HOME SCREEN
+═══════════════════════════════════════ -->
+<div id="home" class="screen">
+  <div class="home-header">
+    <div class="app-logo">
+      <span style="font-size:32px">📚</span>
+      <div>
+        <div class="app-name">WAEC PREP APP</div>
+        <div class="app-tagline">by ExamEdge</div>
+      </div>
+    </div>
+    <div class="home-subtitle">Practice. Learn. Excel.</div>
+  </div>
+
+  <!-- Streak -->
+  <div class="streak-banner">
+    <div class="streak-left">
+      <div class="streak-fire">🔥</div>
+      <div>
+        <div class="streak-num" id="streak-count">0</div>
+        <div class="streak-text" id="streak-label">day streak</div>
+      </div>
+    </div>
+    <div style="text-align:right">
+      <div style="font-size:12px;color:#a5b4fc">Keep it up!</div>
+      <div style="font-size:11px;color:#6366f1;margin-top:3px">Practice daily</div>
+    </div>
+  </div>
+
+  <!-- Daily Quiz -->
+  <div class="daily-banner" id="daily-banner" onclick="App.startDaily()">
+    <div class="daily-left">
+      <div class="daily-icon">⭐</div>
+      <div class="daily-text">
+        <strong>Daily Quiz</strong>
+        <span>10 mixed questions · Fresh daily</span>
+      </div>
+    </div>
+    <button class="daily-btn">Start</button>
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="section-header">
+    <div class="section-title">Quick Start</div>
+  </div>
+  <div class="quick-actions">
+    <div class="action-card primary" onclick="App.renderSubjectsScreen()">
+      <div class="action-icon">📖</div>
+      <div class="action-title">Practice Mode</div>
+      <div class="action-desc">Questions with instant feedback</div>
+    </div>
+    <div class="action-card accent" onclick="App.renderSubjectsScreen()">
+      <div class="action-icon">📋</div>
+      <div class="action-title">Exam Mode</div>
+      <div class="action-desc">Timed full exam simulation</div>
+    </div>
+  </div>
+
+  <!-- Subjects preview -->
+  <div class="section-header">
+    <div class="section-title">Subjects</div>
+    <div class="section-sub">16 subjects available</div>
+  </div>
+  <div style="padding:0 20px 8px;display:flex;gap:8px;flex-wrap:wrap">
+    <span style="background:#1e1b4b;color:#818cf8;border-radius:20px;padding:5px 12px;font-size:12px">Mathematics</span>
+    <span style="background:#064e3b;color:#6ee7b7;border-radius:20px;padding:5px 12px;font-size:12px">Biology</span>
+    <span style="background:#451a03;color:#fbbf24;border-radius:20px;padding:5px 12px;font-size:12px">Chemistry</span>
+    <span style="background:#172554;color:#93c5fd;border-radius:20px;padding:5px 12px;font-size:12px">Physics</span>
+    <span style="background:#2d1d4e;color:#c4b5fd;border-radius:20px;padding:5px 12px;font-size:12px">+ 12 more</span>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Refresh & info -->
+  <div style="padding:0 20px 8px;display:flex;align-items:center;justify-content:space-between">
+    <div style="font-size:12px;color:#475569">Practice questions · Not affiliated with WAEC</div>
+    <button onclick="App.refreshContent()" style="background:none;border:none;color:#818cf8;font-size:12px;cursor:pointer">🔄 Refresh</button>
+  </div>
+  <div class="spacer"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     SUBJECTS SCREEN
+═══════════════════════════════════════ -->
+<div id="subjects" class="screen">
+  <div class="topbar">
+    <button class="topbar-back" onclick="UI.show('home')">← Home</button>
+    <div class="topbar-title">All Subjects</div>
+    <div></div>
+  </div>
+  <div class="spacer" style="height:12px"></div>
+  <div class="section-header">
+    <div class="section-title">Choose a subject</div>
+    <div class="section-sub">Tap a subject to start practising</div>
+  </div>
+  <div class="subjects-grid" id="subjects-grid">
+    <div style="padding:20px;color:#94a3b8;font-size:14px">Loading subjects...</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     SUBJECT DETAIL SCREEN
+═══════════════════════════════════════ -->
+<div id="subject-detail" class="screen">
+  <div class="topbar">
+    <button class="topbar-back" onclick="App.renderSubjectsScreen()">← Subjects</button>
+    <div class="topbar-title" id="subject-detail-title">Subject</div>
+    <div></div>
+  </div>
+
+  <div class="subject-hero">
+    <div class="subject-hero-icon" id="subject-hero-icon">📚</div>
+    <div>
+      <div class="subject-hero-name" id="subject-hero-name">Subject</div>
+      <div class="subject-hero-count" id="subject-hero-count">0 questions</div>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-title">Select Mode</div>
+  </div>
+
+  <div class="mode-cards">
+    <div class="mode-card practice" onclick="App.startPractice()">
+      <div class="mode-icon">📚</div>
+      <div class="mode-info">
+        <div class="mode-name">Practice Mode</div>
+        <div class="mode-desc">See correct answers immediately after each question. Perfect for learning.</div>
+      </div>
+      <div class="mode-arrow">›</div>
+    </div>
+
+    <div class="mode-card exam" onclick="App.startExam()">
+      <div class="mode-icon">📋</div>
+      <div class="mode-info">
+        <div class="mode-name">Exam Mode</div>
+        <div class="mode-desc">Timed exam simulation. No answers shown during exam. Results at the end.</div>
+      </div>
+      <div class="mode-arrow">›</div>
+    </div>
+
+    <div class="mode-card notes" onclick="UI.renderNotes([]); UI.show('notes')">
+      <div class="mode-icon">📒</div>
+      <div class="mode-info">
+        <div class="mode-name">Study Notes</div>
+        <div class="mode-desc">Quick exam-focused summaries to review before practising.</div>
+      </div>
+      <div class="mode-arrow">›</div>
+    </div>
+  </div>
+  <div class="spacer"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     QUIZ SCREEN
+═══════════════════════════════════════ -->
+<div id="quiz" class="screen">
+  <div class="topbar">
+    <button class="topbar-back" onclick="App.goBack('subject-detail')">✕ Exit</button>
+    <div class="topbar-title" id="quiz-title">Practice</div>
+    <button id="exam-submit-btn" onclick="App.finishExam()" style="display:none;background:#ef4444;border:none;color:#fff;border-radius:6px;padding:6px 12px;font-size:12px;cursor:pointer;font-weight:600">Submit</button>
+  </div>
+
+  <div class="quiz-meta">
+    <div class="quiz-counter" id="quiz-counter">1 / 10</div>
+    <div style="display:flex;gap:8px">
+      <div class="quiz-score-badge" id="quiz-score-badge">✓ 0</div>
+      <div class="quiz-timer" id="quiz-timer" style="display:none">⏱ 45:00</div>
+    </div>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress-fill" style="width:10%"></div>
+    </div>
+  </div>
+
+  <div class="topic-tag" id="topic-tag">Topic</div>
+
+  <div class="question-card">
+    <div class="question-year" id="question-year">WAEC 2023</div>
+    <div class="question-text" id="question-text">Loading question...</div>
+  </div>
+
+  <div class="options-list" id="options-list"></div>
+
+  <div class="explanation-box" id="explanation-box" style="display:none">
+    <div class="explanation-label">Explanation</div>
+    <div class="explanation-text" id="explanation-text"></div>
+  </div>
+
+  <div class="quiz-nav">
+    <button class="btn btn-primary btn-sm" id="next-btn" onclick="App.nextQuestion()" style="display:none;max-width:140px">
+      Next →
+    </button>
+  </div>
+  <div class="spacer"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     RESULTS SCREEN
+═══════════════════════════════════════ -->
+<div id="results" class="screen">
+  <div class="topbar">
+    <button class="topbar-back" onclick="UI.show('home')">← Home</button>
+    <div class="topbar-title">Results</div>
+    <div></div>
+  </div>
+
+  <div class="results-wrap">
+    <!-- Score ring -->
+    <div class="score-ring-wrap">
+      <div class="score-ring">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+          <circle cx="70" cy="70" r="54" fill="none" stroke="#2D2D4E" stroke-width="12"/>
+          <circle cx="70" cy="70" r="54" fill="none" stroke="#10B981" stroke-width="12"
+            stroke-linecap="round" id="score-arc" stroke-dasharray="0 339"/>
+        </svg>
+        <div class="score-ring-label">
+          <div class="score-pct" id="score-pct-val">0%</div>
+          <div class="score-sub" id="score-sub">0/0 correct</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grade -->
+    <div class="result-grade">
+      <div class="grade-badge" id="grade-badge">Grade</div>
+      <div style="font-size:13px;margin-top:4px">
+        <span id="result-subject" style="color:#818cf8;font-weight:600"></span>
+        <span style="color:#475569"> · </span>
+        <span id="result-mode" style="color:#94a3b8"></span>
+      </div>
+      <div class="grade-msg" id="grade-msg" style="margin-top:8px"></div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row">
+      <div class="stat-box correct">
+        <div class="stat-val" id="stat-correct">0</div>
+        <div class="stat-lbl">Correct</div>
+      </div>
+      <div class="stat-box wrong">
+        <div class="stat-val" id="stat-wrong">0</div>
+        <div class="stat-lbl">Wrong</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-val" id="stat-total">0</div>
+        <div class="stat-lbl">Total</div>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="results-actions">
+      <button class="btn btn-primary" onclick="App.startPractice()">Practice Again</button>
+      <button class="btn btn-outline" onclick="UI.show('home')">← Home</button>
+    </div>
+
+    <!-- Review Answers -->
+    <div class="section-header" style="padding:4px 0 12px">
+      <div class="section-title">Review Answers</div>
+      <div class="section-sub">See explanations for all questions</div>
+    </div>
+    <div class="review-list" id="review-list"></div>
+  </div>
+  <div class="spacer"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     PROGRESS SCREEN
+═══════════════════════════════════════ -->
+<div id="progress" class="screen">
+  <div class="topbar">
+    <div></div>
+    <div class="topbar-title">My Progress</div>
+    <div></div>
+  </div>
+
+  <div style="padding:16px 20px 0">
+    <div class="section-title">Overview</div>
+  </div>
+
+  <div style="padding:12px 20px 0">
+    <div class="prog-overview">
+      <div class="prog-card">
+        <div class="prog-card-icon">📝</div>
+        <div class="prog-card-val" id="prog-total-quizzes">0</div>
+        <div class="prog-card-lbl">Total Quizzes</div>
+      </div>
+      <div class="prog-card">
+        <div class="prog-card-icon">📊</div>
+        <div class="prog-card-val" id="prog-avg-score">0%</div>
+        <div class="prog-card-lbl">Average Score</div>
+      </div>
+      <div class="prog-card">
+        <div class="prog-card-icon">🔥</div>
+        <div class="prog-card-val" id="prog-streak">0</div>
+        <div class="prog-card-lbl">Day Streak</div>
+      </div>
+      <div class="prog-card">
+        <div class="prog-card-icon">🏆</div>
+        <div class="prog-card-val" id="prog-best">0%</div>
+        <div class="prog-card-lbl">Best Score</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding:16px 20px 8px">
+    <div class="section-title">Weak Topics</div>
+    <div class="section-sub">Areas that need more practice</div>
+  </div>
+  <div style="padding:0 20px" id="weak-topics-list"></div>
+
+  <div style="padding:16px 20px 8px">
+    <div class="section-title">Quiz History</div>
+  </div>
+  <div style="padding:0 20px" id="history-list"></div>
+  <div class="spacer"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     STUDY NOTES SCREEN
+═══════════════════════════════════════ -->
+<div id="notes" class="screen">
+  <div class="topbar">
+    <div></div>
+    <div class="topbar-title">Study Notes</div>
+    <div></div>
+  </div>
+
+  <div class="spacer" style="height:16px"></div>
+  <div class="notes-intro">
+    <div class="notes-intro-card">
+      <div class="notes-intro-title">📒 Exam-Focused Summaries</div>
+      <div class="notes-intro-text">
+        Quick, concise notes covering key topics for each subject. Perfect for last-minute revision before your WAEC exam.
+        <br><br>
+        <strong style="color:#818cf8">Content is being added progressively.</strong> Check back regularly for updates.
+      </div>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-title">Subjects</div>
+  </div>
+  <div class="notes-subject-list" id="notes-subject-list"></div>
+  <div class="spacer"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     BOTTOM NAVIGATION
+═══════════════════════════════════════ -->
+<nav class="bottom-nav">
+  <button class="nav-item active" data-screen="home">
+    <div class="nav-icon">🏠</div>
+    <div class="nav-label">Home</div>
+  </button>
+  <button class="nav-item" data-screen="subjects">
+    <div class="nav-icon">📚</div>
+    <div class="nav-label">Subjects</div>
+  </button>
+  <button class="nav-item" data-screen="progress">
+    <div class="nav-icon">📊</div>
+    <div class="nav-label">Progress</div>
+  </button>
+  <button class="nav-item" data-screen="notes">
+    <div class="nav-icon">📒</div>
+    <div class="nav-label">Notes</div>
+  </button>
+</nav>
+
+
+<!-- ═══════════════════════════════════════
+     PWA INSTALL BANNER
+═══════════════════════════════════════ -->
+<div id="install-banner" style="display:none" class="install-banner">
+  <div style="font-size:24px">📲</div>
+  <div class="install-text">
+    <strong>Install WAEC Prep App</strong><br>
+    Use offline, anytime. No internet needed after install.
+  </div>
+  <button class="btn btn-primary btn-sm" onclick="App.promptInstall()" style="width:auto;white-space:nowrap">Install</button>
+  <button class="install-close" onclick="App.dismissInstall()">×</button>
+</div>
+
+
+<!-- Scripts -->
+<script src="config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+<!-- Show exam submit button in exam mode -->
+<script>
+  // Watch for exam mode to show submit button
+  const _origRenderQ = UI.renderQuestion.bind(UI);
+  UI.renderQuestion = function(q, progress, mode) {
+    _origRenderQ(q, progress, mode);
+    const btn = document.getElementById('exam-submit-btn');
+    if (btn) btn.style.display = mode === 'exam' ? 'block' : 'none';
+  };
+</script>
+
+</body>
+</html>

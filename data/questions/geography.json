@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "subject": "geography",
+  "questions": [
+    {
+      "id": "geo_001", "subject": "geography", "topic": "Physical Geography", "year": 2023,
+      "question": "What is the longest river in Africa?",
+      "options": ["Congo River", "Niger River", "Zambezi River", "Nile River"],
+      "answer": "Nile River",
+      "explanation": "The Nile River (~6,650 km) is the longest river in Africa. It flows northward through northeastern Africa into the Mediterranean Sea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geo_002", "subject": "geography", "topic": "Maps & Location", "year": 2023,
+      "question": "The imaginary line at 0° latitude is called the:",
+      "options": ["Prime Meridian", "Tropic of Cancer", "Arctic Circle", "Equator"],
+      "answer": "Equator",
+      "explanation": "The Equator is the imaginary line at 0° latitude that divides Earth into the Northern and Southern Hemispheres. It is equidistant from both poles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geo_003", "subject": "geography", "topic": "Rocks & Minerals", "year": 2022,
+      "question": "Rocks formed from cooled and solidified magma are called:",
+      "options": ["Sedimentary rocks", "Metamorphic rocks", "Fossil rocks", "Igneous rocks"],
+      "answer": "Igneous rocks",
+      "explanation": "Igneous rocks form when magma (underground) or lava (on the surface) cools and solidifies. Examples include granite and basalt.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geo_004", "subject": "geography", "topic": "Nigeria Geography", "year": 2022,
+      "question": "What is the capital city of Nigeria?",
+      "options": ["Lagos", "Kano", "Ibadan", "Abuja"],
+      "answer": "Abuja",
+      "explanation": "Abuja became Nigeria's Federal Capital Territory in 1991, replacing Lagos. It was purpose-built as a capital city in the centre of the country.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geo_005", "subject": "geography", "topic": "Climate & Weather", "year": 2021,
+      "question": "The climate zone found along the Equator is called:",
+      "options": ["Temperate", "Mediterranean", "Desert", "Equatorial"],
+      "answer": "Equatorial",
+      "explanation": "The equatorial climate zone is found near the Equator (between 5°N and 5°S). It is characterized by high temperatures, heavy rainfall, and no distinct dry season.",
+      "difficulty": "easy"
+    }
+  ]
+}

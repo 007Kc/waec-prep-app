@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "subject": "english",
+  "questions": [
+    {
+      "id": "eng_001",
+      "subject": "english",
+      "topic": "Grammar",
+      "year": 2023,
+      "question": "Choose the grammatically correct sentence:",
+      "options": ["She don't like rice.", "She doesn't likes rice.", "She doesn't like rice.", "She not like rice."],
+      "answer": "She doesn't like rice.",
+      "explanation": "With third-person singular subjects (she/he/it), use 'doesn't' + base form of the verb. 'Doesn't like' is correct, not 'doesn't likes' or 'don't like'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eng_002",
+      "subject": "english",
+      "topic": "Vocabulary",
+      "year": 2023,
+      "question": "What is the antonym of 'benevolent'?",
+      "options": ["Kind", "Generous", "Malevolent", "Charitable"],
+      "answer": "Malevolent",
+      "explanation": "Benevolent means kind and well-meaning. Its antonym (opposite) is malevolent, which means having or showing a wish to do evil to others.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "eng_003",
+      "subject": "english",
+      "topic": "Grammar",
+      "year": 2022,
+      "question": "What is the plural of 'child'?",
+      "options": ["Childs", "Childes", "Childrens", "Children"],
+      "answer": "Children",
+      "explanation": "Child is an irregular noun. Its plural is 'children', not 'childs'. Irregular plurals don't follow standard -s or -es rules.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eng_004",
+      "subject": "english",
+      "topic": "Parts of Speech",
+      "year": 2022,
+      "question": "Which of these words is a conjunction?",
+      "options": ["Quickly", "Beautiful", "Although", "Happiness"],
+      "answer": "Although",
+      "explanation": "A conjunction connects words, phrases, or clauses. 'Although' is a subordinating conjunction. The others are: 'quickly' (adverb), 'beautiful' (adjective), 'happiness' (noun).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eng_005",
+      "subject": "english",
+      "topic": "Comprehension",
+      "year": 2021,
+      "question": "The word 'audible' means:",
+      "options": ["Visible to the eye", "Related to water", "Related to fire", "Loud enough to be heard"],
+      "answer": "Loud enough to be heard",
+      "explanation": "Audible comes from the Latin 'audire' meaning to hear. Something audible is capable of being heard. Example: 'The music was barely audible from outside.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "eng_006",
+      "subject": "english",
+      "topic": "Grammar",
+      "year": 2023,
+      "question": "Identify the correct use of the apostrophe:",
+      "options": ["The book's are on the table.", "The books' cover is torn.", "The book's cover is torn.", "The books is on the table."],
+      "answer": "The book's cover is torn.",
+      "explanation": "'Book's' shows possession (the cover belonging to the book). An apostrophe + s is added to a singular noun to show ownership.",
+      "difficulty": "medium"
+    }
+  ]
+}
