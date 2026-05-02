@@ -157,7 +157,7 @@
       <div class="mode-icon">📋</div>
       <div class="mode-info">
         <div class="mode-name">Exam Mode</div>
-        <div class="mode-desc">Timed exam simulation. No answers shown during exam. Results at the end.</div>
+        <div class="mode-desc">Choose a year, then take a timed exam simulation.</div>
       </div>
       <div class="mode-arrow">›</div>
     </div>
@@ -178,9 +178,33 @@
 <!-- ═══════════════════════════════════════
      QUIZ SCREEN
 ═══════════════════════════════════════ -->
+<div id="exam-years" class="screen">
+  <div class="topbar">
+    <button class="topbar-back" onclick="UI.show('subject-detail')">&lt;- Subject</button>
+    <div class="topbar-title" id="exam-years-title">Subject</div>
+    <div></div>
+  </div>
+
+  <div class="subject-hero">
+    <div class="subject-hero-icon" id="exam-years-hero-icon">ðŸ“‹</div>
+    <div>
+      <div class="subject-hero-name" id="exam-years-hero-name">Subject</div>
+      <div class="subject-hero-count" id="exam-years-hero-count">0 exam questions</div>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-title">Choose Exam Year</div>
+    <div class="section-sub">Practice mode still uses all available questions</div>
+  </div>
+
+  <div class="year-grid" id="exam-years-grid"></div>
+  <div class="spacer"></div>
+</div>
+
 <div id="quiz" class="screen">
   <div class="topbar">
-    <button class="topbar-back" onclick="App.goBack('subject-detail')">✕ Exit</button>
+    <button class="topbar-back" onclick="App.exitQuiz()">✕ Exit</button>
     <div class="topbar-title" id="quiz-title">Practice</div>
     <button id="exam-submit-btn" onclick="App.finishExam()" style="display:none;background:#ef4444;border:none;color:#fff;border-radius:6px;padding:6px 12px;font-size:12px;cursor:pointer;font-weight:600">Submit</button>
   </div>

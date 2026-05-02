@@ -1,5 +1,5 @@
-const CACHE_NAME = 'waec-prep-v1.0.0';
-const DATA_CACHE = 'waec-data-v1.0.0';
+const CACHE_NAME = 'waec-prep-v1.0.4';
+const DATA_CACHE = 'waec-data-v1.0.4';
 
 const STATIC_ASSETS = [
   '/',

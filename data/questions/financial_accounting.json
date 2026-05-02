@@ -1,17 +1,18 @@
 {
   "version": "1.0.0",
   "subject": "financial_accounting",
-  "questions": [
+  "years": [
     {
-      "id": "financial_accounting_001",
-      "subject": "financial_accounting",
-      "topic": "General",
       "year": 2023,
-      "question": "Sample question for financial_accounting — add your questions here.",
-      "options": ["Option A", "Option B", "Option C", "Option D"],
-      "answer": "Option A",
-      "explanation": "This is a placeholder. Replace with real WAEC-style questions.",
-      "difficulty": "easy"
+      "questions": []
+    },
+    {
+      "year": 2022,
+      "questions": []
+    },
+    {
+      "year": 2021,
+      "questions": []
     }
   ]
 }

@@ -1,94 +1,149 @@
 {
   "version": "1.0.0",
   "subject": "physics",
-  "questions": [
+  "years": [
     {
-      "id": "phy_001",
-      "subject": "physics",
-      "topic": "Mechanics",
       "year": 2023,
-      "question": "What is the SI unit of force?",
-      "options": ["Watt", "Joule", "Pascal", "Newton"],
-      "answer": "Newton",
-      "explanation": "Force is measured in Newtons (N), named after Isaac Newton. 1 Newton = 1 kg⋅m/s², which is the force needed to accelerate 1 kg by 1 m/s².",
-      "difficulty": "easy"
+      "questions": [
+        {
+          "id": "phy_001",
+          "subject": "physics",
+          "topic": "Mechanics",
+          "year": 2023,
+          "question": "What is the SI unit of force?",
+          "options": [
+            "Watt",
+            "Joule",
+            "Pascal",
+            "Newton"
+          ],
+          "answer": "Newton",
+          "explanation": "Force is measured in Newtons (N), named after Isaac Newton. 1 Newton = 1 kg⋅m/s², which is the force needed to accelerate 1 kg by 1 m/s².",
+          "difficulty": "easy"
+        },
+        {
+          "id": "phy_002",
+          "subject": "physics",
+          "topic": "Waves & Light",
+          "year": 2023,
+          "question": "The speed of light in a vacuum is approximately:",
+          "options": [
+            "3 × 10⁶ m/s",
+            "3 × 10⁸ m/s",
+            "3 × 10¹⁰ m/s",
+            "3 × 10⁴ m/s"
+          ],
+          "answer": "3 × 10⁸ m/s",
+          "explanation": "The speed of light in a vacuum (c) ≈ 3 × 10⁸ m/s (300,000 km/s). This is the fastest speed possible in the universe.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "phy_006",
+          "subject": "physics",
+          "topic": "Mechanics",
+          "year": 2023,
+          "question": "A car travels 120 km in 2 hours. What is its average speed?",
+          "options": [
+            "40 km/h",
+            "50 km/h",
+            "60 km/h",
+            "240 km/h"
+          ],
+          "answer": "60 km/h",
+          "explanation": "Speed = Distance ÷ Time = 120 km ÷ 2 hours = 60 km/h.",
+          "difficulty": "easy"
+        }
+      ]
     },
     {
-      "id": "phy_002",
-      "subject": "physics",
-      "topic": "Waves & Light",
-      "year": 2023,
-      "question": "The speed of light in a vacuum is approximately:",
-      "options": ["3 × 10⁶ m/s", "3 × 10⁸ m/s", "3 × 10¹⁰ m/s", "3 × 10⁴ m/s"],
-      "answer": "3 × 10⁸ m/s",
-      "explanation": "The speed of light in a vacuum (c) ≈ 3 × 10⁸ m/s (300,000 km/s). This is the fastest speed possible in the universe.",
-      "difficulty": "easy"
-    },
-    {
-      "id": "phy_003",
-      "subject": "physics",
-      "topic": "Mechanics",
       "year": 2022,
-      "question": "Newton's Third Law states that for every action there is:",
-      "options": ["A greater reaction", "No reaction", "An equal and opposite reaction", "A smaller reaction"],
-      "answer": "An equal and opposite reaction",
-      "explanation": "Newton's Third Law: For every action, there is an equal and opposite reaction. For example, when you push a wall, the wall pushes back on you with the same force.",
-      "difficulty": "easy"
+      "questions": [
+        {
+          "id": "phy_003",
+          "subject": "physics",
+          "topic": "Mechanics",
+          "year": 2022,
+          "question": "Newton's Third Law states that for every action there is:",
+          "options": [
+            "A greater reaction",
+            "No reaction",
+            "An equal and opposite reaction",
+            "A smaller reaction"
+          ],
+          "answer": "An equal and opposite reaction",
+          "explanation": "Newton's Third Law: For every action, there is an equal and opposite reaction. For example, when you push a wall, the wall pushes back on you with the same force.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "phy_004",
+          "subject": "physics",
+          "topic": "Electricity",
+          "year": 2022,
+          "question": "The unit of electrical resistance is:",
+          "options": [
+            "Ampere",
+            "Volt",
+            "Watt",
+            "Ohm"
+          ],
+          "answer": "Ohm",
+          "explanation": "Electrical resistance is measured in Ohms (Ω), named after Georg Simon Ohm. It measures how much a material opposes the flow of electric current.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "phy_007",
+          "subject": "physics",
+          "topic": "Waves & Light",
+          "year": 2022,
+          "question": "Which type of wave does NOT require a medium to travel?",
+          "options": [
+            "Sound wave",
+            "Water wave",
+            "Seismic wave",
+            "Electromagnetic wave"
+          ],
+          "answer": "Electromagnetic wave",
+          "explanation": "Electromagnetic waves (light, radio waves, X-rays) can travel through a vacuum because they don't need particles to vibrate. Sound and water waves need a medium.",
+          "difficulty": "medium"
+        }
+      ]
     },
     {
-      "id": "phy_004",
-      "subject": "physics",
-      "topic": "Electricity",
-      "year": 2022,
-      "question": "The unit of electrical resistance is:",
-      "options": ["Ampere", "Volt", "Watt", "Ohm"],
-      "answer": "Ohm",
-      "explanation": "Electrical resistance is measured in Ohms (Ω), named after Georg Simon Ohm. It measures how much a material opposes the flow of electric current.",
-      "difficulty": "easy"
-    },
-    {
-      "id": "phy_005",
-      "subject": "physics",
-      "topic": "Electricity",
       "year": 2021,
-      "question": "Ohm's Law states that V =",
-      "options": ["I/R", "IR", "I+R", "I-R"],
-      "answer": "IR",
-      "explanation": "Ohm's Law: V = IR, where V = Voltage (Volts), I = Current (Amperes), R = Resistance (Ohms). Voltage is directly proportional to current.",
-      "difficulty": "easy"
-    },
-    {
-      "id": "phy_006",
-      "subject": "physics",
-      "topic": "Mechanics",
-      "year": 2023,
-      "question": "A car travels 120 km in 2 hours. What is its average speed?",
-      "options": ["40 km/h", "50 km/h", "60 km/h", "240 km/h"],
-      "answer": "60 km/h",
-      "explanation": "Speed = Distance ÷ Time = 120 km ÷ 2 hours = 60 km/h.",
-      "difficulty": "easy"
-    },
-    {
-      "id": "phy_007",
-      "subject": "physics",
-      "topic": "Waves & Light",
-      "year": 2022,
-      "question": "Which type of wave does NOT require a medium to travel?",
-      "options": ["Sound wave", "Water wave", "Seismic wave", "Electromagnetic wave"],
-      "answer": "Electromagnetic wave",
-      "explanation": "Electromagnetic waves (light, radio waves, X-rays) can travel through a vacuum because they don't need particles to vibrate. Sound and water waves need a medium.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "phy_008",
-      "subject": "physics",
-      "topic": "Mechanics",
-      "year": 2021,
-      "question": "What is the formula for pressure?",
-      "options": ["P = mv", "P = mgh", "P = F/A", "P = ½mv²"],
-      "answer": "P = F/A",
-      "explanation": "Pressure = Force ÷ Area (P = F/A). The unit is Pascal (Pa) = N/m². Higher force or smaller area means greater pressure.",
-      "difficulty": "easy"
+      "questions": [
+        {
+          "id": "phy_005",
+          "subject": "physics",
+          "topic": "Electricity",
+          "year": 2021,
+          "question": "Ohm's Law states that V =",
+          "options": [
+            "I/R",
+            "IR",
+            "I+R",
+            "I-R"
+          ],
+          "answer": "IR",
+          "explanation": "Ohm's Law: V = IR, where V = Voltage (Volts), I = Current (Amperes), R = Resistance (Ohms). Voltage is directly proportional to current.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "phy_008",
+          "subject": "physics",
+          "topic": "Mechanics",
+          "year": 2021,
+          "question": "What is the formula for pressure?",
+          "options": [
+            "P = mv",
+            "P = mgh",
+            "P = F/A",
+            "P = ½mv²"
+          ],
+          "answer": "P = F/A",
+          "explanation": "Pressure = Force ÷ Area (P = F/A). The unit is Pascal (Pa) = N/m². Higher force or smaller area means greater pressure.",
+          "difficulty": "easy"
+        }
+      ]
     }
   ]
 }

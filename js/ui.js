@@ -64,6 +64,27 @@ const UI = (() => {
   }
 
   // ── QUIZ SCREEN ──
+  function renderExamYears(subject, groups) {
+    document.getElementById('exam-years-title').textContent = subject.name;
+    document.getElementById('exam-years-hero-icon').textContent = subject.icon;
+    document.getElementById('exam-years-hero-name').textContent = subject.name;
+
+    const total = groups.reduce((sum, group) => sum + group.questions.length, 0);
+    document.getElementById('exam-years-hero-count').textContent = `${total} exam questions`;
+
+    const grid = document.getElementById('exam-years-grid');
+    grid.innerHTML = groups.map(group => {
+      const count = group.questions.length;
+      const disabled = count === 0;
+      return `
+        <button class="year-card ${disabled ? 'disabled' : ''}" ${disabled ? 'disabled' : `onclick="App.startExamYear(${group.year})"`}>
+          <span class="year-value">${group.year}</span>
+          <span class="year-count">${count ? `${count} questions` : 'Coming soon'}</span>
+        </button>
+      `;
+    }).join('');
+  }
+
   function renderQuestion(q, progress, mode) {
     const isExam = mode === 'exam';
     document.getElementById('quiz-title').textContent = isExam ? '📋 Exam Mode' : '📚 Practice Mode';
@@ -78,7 +99,7 @@ const UI = (() => {
       scoreBadge.style.display = 'none';
     } else {
       scoreBadge.style.display = 'inline-flex';
-      scoreBadge.textContent = `✓ ${progress.score}`;
+      scoreBadge.textContent = `Score ${progress.score}`;
     }
 
     const timerEl = document.getElementById('quiz-timer');
@@ -99,29 +120,17 @@ const UI = (() => {
 
   function showAnswerFeedback(result, mode) {
     if (mode === 'exam') {
-      // In exam mode just highlight selection
-      const btns = document.querySelectorAll('.option-btn');
-      btns.forEach(b => {
-        if (b.querySelector('.option-text').textContent === Quiz.getCurrentQuestion().options[0]) { }
-        b.disabled = true;
-      });
-      document.getElementById('next-btn').style.display = 'flex';
+      const prog = Quiz.getProgress();
+      const nextBtn = document.getElementById('next-btn');
+      nextBtn.textContent = prog.current >= prog.total ? 'See Results →' : 'Next →';
+      nextBtn.style.display = 'flex';
       return;
     }
 
     const btns = document.querySelectorAll('.option-btn');
     btns.forEach(btn => {
-      btn.disabled = true;
       const text = btn.querySelector('.option-text').textContent;
       if (text === result.correct) btn.classList.add('correct');
-    });
-
-    // Find clicked button
-    document.querySelectorAll('.option-btn').forEach(btn => {
-      const text = btn.querySelector('.option-text').textContent;
-      if (text !== result.correct && btn.disabled) {
-        // If it was the selected wrong one it will already be disabled via onclick
-      }
     });
 
     const expBox = document.getElementById('explanation-box');
@@ -129,27 +138,32 @@ const UI = (() => {
     expBox.style.display = 'block';
     document.getElementById('next-btn').style.display = 'flex';
 
-    const nextBtn = document.getElementById('next-btn');
     const prog = Quiz.getProgress();
+    const scoreBadge = document.getElementById('quiz-score-badge');
+    if (scoreBadge) scoreBadge.textContent = `Score ${prog.score}`;
+
+    const nextBtn = document.getElementById('next-btn');
     nextBtn.textContent = prog.current >= prog.total ? 'See Results →' : 'Next →';
   }
 
   function markSelectedOption(optionText, isCorrect) {
     document.querySelectorAll('.option-btn').forEach(btn => {
+      btn.disabled = false;
+      btn.classList.remove('selected', 'correct', 'wrong');
       if (btn.querySelector('.option-text').textContent === optionText) {
         btn.classList.add(isCorrect ? 'correct' : 'wrong');
         btn.classList.add('selected');
       }
-      btn.disabled = true;
     });
   }
 
   function markSelectedExam(optionText) {
     document.querySelectorAll('.option-btn').forEach(btn => {
+      btn.disabled = false;
+      btn.classList.remove('selected', 'correct', 'wrong');
       if (btn.querySelector('.option-text').textContent === optionText) {
         btn.classList.add('selected');
       }
-      btn.disabled = true;
     });
   }
 
@@ -277,7 +291,7 @@ const UI = (() => {
   }
 
   return {
-    show, toast, renderHome, renderSubjects, renderSubjectDetail,
+    show, toast, renderHome, renderSubjects, renderSubjectDetail, renderExamYears,
     renderQuestion, showAnswerFeedback, markSelectedOption, markSelectedExam,
     updateTimer, renderResults, renderProgress, renderNotes
   };

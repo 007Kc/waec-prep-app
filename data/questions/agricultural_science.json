@@ -1,17 +1,971 @@
 {
   "version": "1.0.0",
   "subject": "agricultural_science",
-  "questions": [
+  "years": [
     {
-      "id": "agricultural_science_001",
-      "subject": "agricultural_science",
-      "topic": "General",
-      "year": 2023,
-      "question": "Sample question for agricultural_science — add your questions here.",
-      "options": ["Option A", "Option B", "Option C", "Option D"],
-      "answer": "Option A",
-      "explanation": "This is a placeholder. Replace with real WAEC-style questions.",
-      "difficulty": "easy"
+      "year": 2001,
+      "questions": [
+        {
+          "id": "agric_001",
+          "subject": "agricultural_science",
+          "topic": "General Agriculture",
+          "year": 2001,
+          "question": "Which of the following occupations is not associated with agriculture?",
+          "options": [
+            "Production of polythene",
+            "Production of honey",
+            "Fertilizer production",
+            "Saw-milling"
+          ],
+          "answer": "Production of polythene",
+          "explanation": "Production of polythene is an industrial activity, unlike the others which are agriculture-related.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_002",
+          "subject": "agricultural_science",
+          "topic": "Agricultural Economics",
+          "year": 2001,
+          "question": "Which of the following factors most influences the standard of living of individuals in a community?",
+          "options": [
+            "Food crop production",
+            "Availability of machinery",
+            "Production of raw materials",
+            "Foreign exchange earnings"
+          ],
+          "answer": "Foreign exchange earnings",
+          "explanation": "Foreign exchange earnings improve national income and economic stability, influencing living standards.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_003",
+          "subject": "agricultural_science",
+          "topic": "Farming Systems",
+          "year": 2001,
+          "question": "Subsistence farming is not characterised by",
+          "options": [
+            "the use of crude farm tools",
+            "the use of extended family holdings",
+            "low application of fertilizers",
+            "low yields"
+          ],
+          "answer": "the use of extended family holdings",
+          "explanation": "Subsistence farming is small-scale and usually based on nuclear family labour, not extended holdings.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_004",
+          "subject": "agricultural_science",
+          "topic": "Agricultural Development",
+          "year": 2001,
+          "question": "The factors hindering the development of agriculture in West Africa include the following except",
+          "options": [
+            "land tenure system",
+            "inadequate rural infrastructure",
+            "lack of rural markets",
+            "poor transportation facilities"
+          ],
+          "answer": "lack of rural markets",
+          "explanation": "Rural markets exist; the major issues are infrastructure, transport, and land tenure.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_005",
+          "subject": "agricultural_science",
+          "topic": "Agricultural Policy",
+          "year": 2001,
+          "question": "Government agricultural regulations are made to control the following except the",
+          "options": [
+            "spread of diseases",
+            "exploitation of natural resources",
+            "control of crops and animals quality",
+            "use of exotic breeds"
+          ],
+          "answer": "use of exotic breeds",
+          "explanation": "Regulations typically focus on disease control, quality, and resource use, not restricting breed types.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_006",
+          "subject": "agricultural_science",
+          "topic": "Agricultural Development",
+          "year": 2001,
+          "question": "The primary role of government in agricultural development is to",
+          "options": [
+            "provide improved homesteads for farmers",
+            "formulate good agricultural policies",
+            "provide extension services",
+            "sell farmers' produce through export"
+          ],
+          "answer": "formulate good agricultural policies",
+          "explanation": "Policy-making guides the entire agricultural system and supports other activities like extension services.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_007",
+          "subject": "agricultural_science",
+          "topic": "Land",
+          "year": 2001,
+          "question": "Which of the following statements about land is not correct?",
+          "options": [
+            "It is a basic requirement for production",
+            "Its supply is limited",
+            "Indiscriminate use can cause it to deteriorate",
+            "It can be relocated"
+          ],
+          "answer": "It can be relocated",
+          "explanation": "Land is fixed in location and cannot be moved from one place to another.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_008",
+          "subject": "agricultural_science",
+          "topic": "Wildlife",
+          "year": 2001,
+          "question": "Poaching is prohibited in game reserves in order to",
+          "options": [
+            "preserve wildlife",
+            "starve hunters",
+            "reduce wildlife population",
+            "protect hunters from wild animals"
+          ],
+          "answer": "preserve wildlife",
+          "explanation": "Poaching threatens wildlife populations, so it is banned to conserve animals.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_009",
+          "subject": "agricultural_science",
+          "topic": "Climate",
+          "year": 2001,
+          "question": "In crop plants, high temperatures may cause",
+          "options": [
+            "premature dropping of fruits",
+            "delayed ripening of fruits",
+            "formation of woody stems",
+            "prolonged drying of seeds"
+          ],
+          "answer": "premature dropping of fruits",
+          "explanation": "Excess heat stresses plants, causing flower and fruit drop.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_010",
+          "subject": "agricultural_science",
+          "topic": "Crop Production",
+          "year": 2001,
+          "question": "A physical factor affecting crop production is",
+          "options": [
+            "man",
+            "temperature",
+            "micro organisms",
+            "vegetation"
+          ],
+          "answer": "temperature",
+          "explanation": "Temperature is a climatic (physical) factor directly influencing crop growth.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_011",
+          "subject": "agricultural_science",
+          "topic": "Soil Science",
+          "year": 2001,
+          "question": "The most active agent of physical weathering of rocks in arid regions is",
+          "options": [
+            "ice",
+            "water",
+            "wind",
+            "animals"
+          ],
+          "answer": "wind",
+          "explanation": "In arid regions, wind is the major agent of physical weathering due to lack of water.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_012",
+          "subject": "agricultural_science",
+          "topic": "Soil Formation",
+          "year": 2001,
+          "question": "The chemical weathering that is responsible for changing haematite to limestone is",
+          "options": [
+            "hydration",
+            "solution",
+            "oxidation",
+            "hydrolysis"
+          ],
+          "answer": "solution",
+          "explanation": "Solution involves dissolving minerals, contributing to transformation processes in soil formation.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "agric_013",
+          "subject": "agricultural_science",
+          "topic": "Soil Chemistry",
+          "year": 2001,
+          "question": "Liming is used to correct soil's",
+          "options": [
+            "neutrality",
+            "acidity",
+            "cation exchange capacity",
+            "porosity"
+          ],
+          "answer": "acidity",
+          "explanation": "Liming raises soil pH and reduces acidity, making nutrients more available.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_014",
+          "subject": "agricultural_science",
+          "topic": "Soil Science",
+          "year": 2001,
+          "question": "A vertical section through the soil is referred to as soil",
+          "options": [
+            "profile",
+            "horizon",
+            "structure",
+            "texture"
+          ],
+          "answer": "profile",
+          "explanation": "A soil profile shows the vertical arrangement of soil layers.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_015",
+          "subject": "agricultural_science",
+          "topic": "Soil Texture",
+          "year": 2001,
+          "question": "In the determination of soil texture, a soil sample was found to be smooth and powdery when dry and formed a cast when wet. That soil is",
+          "options": [
+            "clay",
+            "silt",
+            "loam",
+            "sand"
+          ],
+          "answer": "silt",
+          "explanation": "Silt soils are smooth when dry and can form a cast when moist.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_016",
+          "subject": "agricultural_science",
+          "topic": "Plant Nutrition",
+          "year": 2001,
+          "question": "Which of the following mineral elements is essential for chlorophyll formation?",
+          "options": [
+            "Sodium",
+            "Molybdenum",
+            "Boron",
+            "Magnesium"
+          ],
+          "answer": "Magnesium",
+          "explanation": "Magnesium is a central component of chlorophyll molecules.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_017",
+          "subject": "agricultural_science",
+          "topic": "Soil Fertility",
+          "year": 2001,
+          "question": "Replenishing soil nutrients involves the following except",
+          "options": [
+            "leaching",
+            "fallowing",
+            "cover cropping",
+            "liming"
+          ],
+          "answer": "leaching",
+          "explanation": "Leaching removes nutrients from soil rather than replenishing them.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_018",
+          "subject": "agricultural_science",
+          "topic": "Farm Power",
+          "year": 2001,
+          "question": "Which of the following is not a source of farm power?",
+          "options": [
+            "Wind",
+            "Bull",
+            "Tractor",
+            "Plough"
+          ],
+          "answer": "Plough",
+          "explanation": "A plough is a farm implement, not a power source.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_019",
+          "subject": "agricultural_science",
+          "topic": "Farm Power",
+          "year": 2001,
+          "question": "Which of the following sources of farm power will assist in the tillage of more land per unit time?",
+          "options": [
+            "Man",
+            "Animal",
+            "Wind",
+            "Machine"
+          ],
+          "answer": "Machine",
+          "explanation": "Machines can cover larger areas faster compared to human or animal power.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_020",
+          "subject": "agricultural_science",
+          "topic": "Farm Tools",
+          "year": 2001,
+          "question": "A farm tool used for harvesting heads of rice is the",
+          "options": [
+            "shear",
+            "secateur",
+            "sickle",
+            "rake"
+          ],
+          "answer": "sickle",
+          "explanation": "A sickle is commonly used to harvest cereals like rice.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_021",
+          "subject": "agricultural_science",
+          "topic": "Tillage",
+          "year": 2001,
+          "question": "Which of the following gives the correct order of usage of tillage implements on a virgin land?",
+          "options": [
+            "Harrow → Ridger → Plough",
+            "Ridger → Plough → Harrow",
+            "Harrow → Plough → Ridger",
+            "Plough → Harrow → Ridger"
+          ],
+          "answer": "Plough → Harrow → Ridger",
+          "explanation": "Primary tillage is done with a plough, followed by harrowing to break clods, then ridging for planting.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_022",
+          "subject": "agricultural_science",
+          "topic": "Farm Surveying",
+          "year": 2001,
+          "question": "Farm surveying can be defined as the",
+          "options": [
+            "levelling of land during road construction",
+            "sighting of structures through a theodolite",
+            "making measurements on land from which maps are drawn",
+            "estimation of the type and properties of soil on a farm"
+          ],
+          "answer": "making measurements on land from which maps are drawn",
+          "explanation": "Farm surveying involves measuring land and representing it accurately on maps.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_023",
+          "subject": "agricultural_science",
+          "topic": "Survey Equipment",
+          "year": 2001,
+          "question": "Farm survey equipment include the following except",
+          "options": [
+            "cross staff",
+            "Abney level",
+            "datum",
+            "chain"
+          ],
+          "answer": "datum",
+          "explanation": "Datum is a reference point, not a physical surveying instrument.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_024",
+          "subject": "agricultural_science",
+          "topic": "Survey Types",
+          "year": 2001,
+          "question": "The type of survey used in determining the flatness or steepness of a farmland is",
+          "options": [
+            "chain survey",
+            "topographical survey",
+            "soil survey",
+            "traverse survey"
+          ],
+          "answer": "topographical survey",
+          "explanation": "Topographical surveys measure elevation and slope of land.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_025",
+          "subject": "agricultural_science",
+          "topic": "Crop Production",
+          "year": 2001,
+          "question": "Which of the following cereal crops most requires nursery practices?",
+          "options": [
+            "Maize",
+            "Rice",
+            "Millet",
+            "Guinea corn"
+          ],
+          "answer": "Rice",
+          "explanation": "Rice is often raised in nurseries before transplanting to the field.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_026",
+          "subject": "agricultural_science",
+          "topic": "Crop Growth",
+          "year": 2001,
+          "question": "The maturity period of groundnut in months is",
+          "options": [
+            "1–2",
+            "2–3",
+            "4–5",
+            "6–7"
+          ],
+          "answer": "4–5",
+          "explanation": "Groundnut typically matures within 4 to 5 months under suitable conditions.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_027",
+          "subject": "agricultural_science",
+          "topic": "Soil PH",
+          "year": 2001,
+          "question": "Oil palm trees do well in soils with pH level of",
+          "options": [
+            "2.5–3.5",
+            "3.5–4.5",
+            "5.5–6.5",
+            "6.5–7.5"
+          ],
+          "answer": "5.5–6.5",
+          "explanation": "Oil palm grows best in slightly acidic soils within this pH range.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_028",
+          "subject": "agricultural_science",
+          "topic": "Storage",
+          "year": 2001,
+          "question": "The optimum temperature for storing yam tuber under cold storage is",
+          "options": [
+            "7°C",
+            "9°C",
+            "13°C",
+            "15°C"
+          ],
+          "answer": "13°C",
+          "explanation": "Yam tubers are best stored around 13°C to avoid chilling injury and spoilage.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_029",
+          "subject": "agricultural_science",
+          "topic": "Plant Structure",
+          "year": 2001,
+          "question": "Which of the following is not an agricultural significance of stems to crops?",
+          "options": [
+            "Modified forms serve as food for man",
+            "Provision of timber",
+            "Useful as materials for propagation",
+            "Useful for cross-breeding in crops"
+          ],
+          "answer": "Useful for cross-breeding in crops",
+          "explanation": "Cross-breeding relates to genetics, not the structural function of stems.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_030",
+          "subject": "agricultural_science",
+          "topic": "Processing",
+          "year": 2001,
+          "question": "During the production of palm oil, the oil palm fruits are boiled in order to",
+          "options": [
+            "extract the raw oil from the epicarp",
+            "prevent high level of oil rancidity",
+            "ease separation of mesocarp from the endocarp",
+            "extract oil from the kernel"
+          ],
+          "answer": "ease separation of mesocarp from the endocarp",
+          "explanation": "Boiling softens the fruit and helps separate the pulp (mesocarp) from the nut.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_031",
+          "subject": "agricultural_science",
+          "topic": "Calculation",
+          "year": 2001,
+          "question": "If the recommended seed rate of maize is 20 kg per hectare, calculate the amount of seeds required for 1.8 hectares of farmland.",
+          "options": [
+            "11.0 kg",
+            "16.0 kg",
+            "26.0 kg",
+            "36.0 kg"
+          ],
+          "answer": "36.0 kg",
+          "explanation": "Seed rate = 20 kg/ha × 1.8 ha = 36 kg.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_032",
+          "subject": "agricultural_science",
+          "topic": "Pests",
+          "year": 2001,
+          "question": "The main vertebrate pests of rice are",
+          "options": [
+            "squirrels",
+            "quela birds",
+            "bush fowls",
+            "monkeys"
+          ],
+          "answer": "quela birds",
+          "explanation": "Quela birds are major pests of rice as they feed on grains in large numbers.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_033",
+          "subject": "agricultural_science",
+          "topic": "Plant Pathology",
+          "year": 2001,
+          "question": "Which of the following statements is true about the effect of nematodes on plants?",
+          "options": [
+            "The plants wilt",
+            "Flowering is induced",
+            "The roots grow faster",
+            "Leaves develop a mosaic appearance"
+          ],
+          "answer": "The plants wilt",
+          "explanation": "Nematodes damage roots, reducing water uptake and causing wilting.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_034",
+          "subject": "agricultural_science",
+          "topic": "Weeds",
+          "year": 2001,
+          "question": "Which of the following statements is not true about weeds?",
+          "options": [
+            "Some weeds are parasitic on crop plants",
+            "Weeds may harbour crop diseases",
+            "All weeds are grasses",
+            "Weeds reduce the nutritional value of a pasture"
+          ],
+          "answer": "All weeds are grasses",
+          "explanation": "Weeds include many plant types, not just grasses.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_035",
+          "subject": "agricultural_science",
+          "topic": "Genetics",
+          "year": 2001,
+          "question": "What will be the genotype ratio of the second filial generation?",
+          "options": [
+            "3:1",
+            "1:3",
+            "2:2",
+            "1:2:1"
+          ],
+          "answer": "1:2:1",
+          "explanation": "A monohybrid cross produces a genotype ratio of 1:2:1 in the F2 generation.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_036",
+          "subject": "agricultural_science",
+          "topic": "Genetics",
+          "year": 2001,
+          "question": "The production of L and I in stage II is achieved through the process of",
+          "options": [
+            "segregation",
+            "assortment",
+            "mutation",
+            "recessiveness"
+          ],
+          "answer": "segregation",
+          "explanation": "Segregation refers to the separation of alleles during gamete formation.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_037",
+          "subject": "agricultural_science",
+          "topic": "Genetics",
+          "year": 2001,
+          "question": "Assuming complete dominance, the tomato fruits in stage III are all",
+          "options": [
+            "long",
+            "short",
+            "oval",
+            "shapeless"
+          ],
+          "answer": "long",
+          "explanation": "With complete dominance, the dominant trait (long fruit) appears in all offspring.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_038",
+          "subject": "agricultural_science",
+          "topic": "Genetics",
+          "year": 2001,
+          "question": "The plants in stage III are all",
+          "options": [
+            "heterozygotes",
+            "homozygotes",
+            "mutants",
+            "polyhybrids"
+          ],
+          "answer": "heterozygotes",
+          "explanation": "The first filial generation (F1) consists of heterozygous individuals.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_039",
+          "subject": "agricultural_science",
+          "topic": "Animal Products",
+          "year": 2001,
+          "question": "In a tannery, the raw materials for the manufacture of leather are",
+          "options": [
+            "hides and hair",
+            "skin and fur",
+            "hides and skin",
+            "hair and fur"
+          ],
+          "answer": "hides and skin",
+          "explanation": "Leather is produced from animal hides and skins.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_040",
+          "subject": "agricultural_science",
+          "topic": "Poultry Anatomy",
+          "year": 2001,
+          "question": "The part of the digestive tract of birds which secrete gastric juice is the",
+          "options": [
+            "oesophagus",
+            "proventriculus",
+            "gizzard",
+            "crop"
+          ],
+          "answer": "proventriculus",
+          "explanation": "The proventriculus is the glandular stomach that secretes gastric juices.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_041",
+          "subject": "agricultural_science",
+          "topic": "Animal Physiology",
+          "year": 2001,
+          "question": "The hormone which is secreted by the testes and is responsible for stimulating male sexual characteristics is known as",
+          "options": [
+            "progesterone",
+            "testosterone",
+            "gonadotropin",
+            "oestrogen"
+          ],
+          "answer": "testosterone",
+          "explanation": "Testosterone is the male sex hormone responsible for development of male characteristics.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_042",
+          "subject": "agricultural_science",
+          "topic": "Poultry Production",
+          "year": 2001,
+          "question": "Production of chicks on a large scale can be achieved using a/an",
+          "options": [
+            "incubator",
+            "broiler",
+            "candler",
+            "debeaker"
+          ],
+          "answer": "incubator",
+          "explanation": "Incubators provide controlled conditions for hatching eggs on a large scale.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_043",
+          "subject": "agricultural_science",
+          "topic": "Animal Nutrition",
+          "year": 2001,
+          "question": "A broiler starter feed should contain",
+          "options": [
+            "high protein but low carbohydrate content",
+            "low protein but high carbohydrate content",
+            "low protein and carbohydrate content",
+            "high protein and carbohydrate content"
+          ],
+          "answer": "high protein but low carbohydrate content",
+          "explanation": "Broiler starter diets require high protein for rapid growth in early stages.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_044",
+          "subject": "agricultural_science",
+          "topic": "Animal Nutrition",
+          "year": 2001,
+          "question": "In animal nutrition, iodine is essential for the production of",
+          "options": [
+            "thyroxin",
+            "oxytocin",
+            "insulin",
+            "progesterone"
+          ],
+          "answer": "thyroxin",
+          "explanation": "Iodine is required for the synthesis of thyroid hormone (thyroxin).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_045",
+          "subject": "agricultural_science",
+          "topic": "Animal Health",
+          "year": 2001,
+          "question": "The natural ability of the body of farm animals to resist invasion of diseases is called",
+          "options": [
+            "quarantine",
+            "vaccination",
+            "immunity",
+            "isolation"
+          ],
+          "answer": "immunity",
+          "explanation": "Immunity refers to the body's ability to resist disease-causing organisms.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_046",
+          "subject": "agricultural_science",
+          "topic": "Animal Diseases",
+          "year": 2001,
+          "question": "In cattle, constant coughing with production of blood stained sputum are signs of",
+          "options": [
+            "rinderpest",
+            "anthrax",
+            "brucellosis",
+            "tuberculosis"
+          ],
+          "answer": "tuberculosis",
+          "explanation": "Tuberculosis affects the lungs and causes persistent coughing with blood-stained sputum.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_047",
+          "subject": "agricultural_science",
+          "topic": "Animal Diseases",
+          "year": 2001,
+          "question": "An example of a viral disease of farm animals is",
+          "options": [
+            "coccidiosis",
+            "mastitis",
+            "foot rot",
+            "Newcastle disease"
+          ],
+          "answer": "Newcastle disease",
+          "explanation": "Newcastle disease is caused by a virus and affects poultry.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_048",
+          "subject": "agricultural_science",
+          "topic": "Poultry Diseases",
+          "year": 2001,
+          "question": "The part of the body normally affected by fowl pox disease is the",
+          "options": [
+            "comb",
+            "beak",
+            "feather",
+            "vent"
+          ],
+          "answer": "comb",
+          "explanation": "Fowl pox commonly affects the comb and other exposed skin areas.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_049",
+          "subject": "agricultural_science",
+          "topic": "Animal Health",
+          "year": 2001,
+          "question": "The eradication of tsetse flies can prevent",
+          "options": [
+            "coccidiosis",
+            "aspergillosis",
+            "tuberculosis",
+            "trypanosomiasis"
+          ],
+          "answer": "trypanosomiasis",
+          "explanation": "Tsetse flies transmit trypanosomes, which cause trypanosomiasis.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_050",
+          "subject": "agricultural_science",
+          "topic": "Parasites",
+          "year": 2001,
+          "question": "A tapeworm absorbs food from its host through the",
+          "options": [
+            "mouth",
+            "scolex",
+            "hook",
+            "body surface"
+          ],
+          "answer": "body surface",
+          "explanation": "Tapeworms absorb nutrients directly through their body surface.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_051",
+          "subject": "agricultural_science",
+          "topic": "Fisheries",
+          "year": 2001,
+          "question": "A herbivorous fish species which breeds fast and is suitable for culture in a pond is",
+          "options": [
+            "Clarias lazera",
+            "Tilapia zillii",
+            "Gymnarchus niloticus",
+            "Chrysichthys nigrodigitatus"
+          ],
+          "answer": "Tilapia zillii",
+          "explanation": "Tilapia species are herbivorous, reproduce quickly, and are ideal for fish farming.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_052",
+          "subject": "agricultural_science",
+          "topic": "Fisheries",
+          "year": 2001,
+          "question": "Which of the following is not true about adding organic manure to a fish pond?",
+          "options": [
+            "reduces the pH of water considerably",
+            "accelerates the growth of planktons",
+            "leads to water pollution",
+            "leads to the depletion of oxygen"
+          ],
+          "answer": "reduces the pH of water considerably",
+          "explanation": "Organic manure mainly increases nutrient levels, promoting plankton growth; it does not significantly reduce pH.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_053",
+          "subject": "agricultural_science",
+          "topic": "Farm Labour",
+          "year": 2001,
+          "question": "The type of labour available to peasant farmers is",
+          "options": [
+            "family labour",
+            "paid labour",
+            "skilled labour",
+            "migrant labour"
+          ],
+          "answer": "family labour",
+          "explanation": "Peasant farmers mainly depend on family members for labour.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_054",
+          "subject": "agricultural_science",
+          "topic": "Economics",
+          "year": 2001,
+          "question": "The factor of production whose reward is profit is",
+          "options": [
+            "land",
+            "labour",
+            "capital",
+            "entrepreneurship"
+          ],
+          "answer": "entrepreneurship",
+          "explanation": "Entrepreneurs organize production and earn profit as their reward.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_055",
+          "subject": "agricultural_science",
+          "topic": "Demand",
+          "year": 2001,
+          "question": "The demand for agricultural produce is generally",
+          "options": [
+            "elastic",
+            "inelastic",
+            "unitary",
+            "static"
+          ],
+          "answer": "inelastic",
+          "explanation": "Demand for food is relatively inelastic because it is a necessity.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_056",
+          "subject": "agricultural_science",
+          "topic": "Market",
+          "year": 2001,
+          "question": "Given a normal situation, what effect will an increase in the supply of cowpea have on its market price?",
+          "options": [
+            "increases",
+            "decreases",
+            "is unaffected",
+            "is unpredictable"
+          ],
+          "answer": "decreases",
+          "explanation": "An increase in supply, with demand constant, leads to a fall in price.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_057",
+          "subject": "agricultural_science",
+          "topic": "Market Stability",
+          "year": 2001,
+          "question": "Which of the following is an effect of stability of market price in agricultural production?",
+          "options": [
+            "Profit of the producer would be constant with constant input cost",
+            "Wholesalers earn more from sales",
+            "Profit of the retailer will be decreased",
+            "Consumers will look for cheaper alternatives"
+          ],
+          "answer": "Profit of the producer would be constant with constant input cost",
+          "explanation": "Stable prices allow producers to predict income when input costs remain unchanged.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "agric_058",
+          "subject": "agricultural_science",
+          "topic": "Agricultural Finance",
+          "year": 2001,
+          "question": "Rural farmers mostly obtain loans from",
+          "options": [
+            "Government",
+            "International Monetary Fund",
+            "Merchant Banks",
+            "Money lenders"
+          ],
+          "answer": "Money lenders",
+          "explanation": "Rural farmers often rely on local money lenders due to easier access.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_059",
+          "subject": "agricultural_science",
+          "topic": "Marketing",
+          "year": 2001,
+          "question": "Marketing processes do not include",
+          "options": [
+            "production",
+            "assembling",
+            "distribution",
+            "processing"
+          ],
+          "answer": "production",
+          "explanation": "Marketing begins after production; production itself is not a marketing process.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "agric_060",
+          "subject": "agricultural_science",
+          "topic": "Marketing",
+          "year": 2001,
+          "question": "Artificial scarcity of agricultural produce is often caused by the following marketing agents except",
+          "options": [
+            "farmers",
+            "wholesalers",
+            "middlemen",
+            "co-operatives"
+          ],
+          "answer": "farmers",
+          "explanation": "Artificial scarcity is typically caused by intermediaries like wholesalers and middlemen, not farmers.",
+          "difficulty": "medium"
+        }
+      ]
     }
   ]
 }

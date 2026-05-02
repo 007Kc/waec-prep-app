@@ -25,7 +25,9 @@ const Quiz = (() => {
   }
 
   function start(questions, mode, subject, subjectName) {
-    state.questions = shuffle(questions).slice(0, mode === 'exam' ? Math.min(40, questions.length) : Math.min(20, questions.length));
+    state.questions = mode === 'exam'
+      ? shuffle(questions)
+      : shuffle(questions).slice(0, Math.min(20, questions.length));
     state.current = 0;
     state.answers = new Array(state.questions.length).fill(null);
     state.score = 0;
@@ -42,13 +44,18 @@ const Quiz = (() => {
     return start(pool, 'daily', 'mixed', 'Daily Quiz');
   }
 
+  function recalculateScore() {
+    state.score = state.answers.reduce((score, answer, i) => {
+      return score + (answer === state.questions[i].answer ? 1 : 0);
+    }, 0);
+  }
+
   function answer(optionText) {
-    if (state.answers[state.current] !== null) return null;
     const q = state.questions[state.current];
     const isCorrect = optionText === q.answer;
     state.answers[state.current] = optionText;
-    if (isCorrect) state.score++;
-    return { isCorrect, correct: q.answer, explanation: q.explanation };
+    recalculateScore();
+    return { isCorrect, selected: optionText, correct: q.answer, explanation: q.explanation };
   }
 
   function next() {
@@ -103,6 +110,7 @@ const Quiz = (() => {
 
   function finish() {
     stopTimer();
+    recalculateScore();
     const duration = Math.round((Date.now() - state.startTime) / 1000);
     const total = state.questions.length;
     const correct = state.score;

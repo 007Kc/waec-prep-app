@@ -3,6 +3,7 @@
 const App = (() => {
   let subjects = [];
   let questionsCache = {};
+  let questionGroupsCache = {};
   let currentSubject = null;
   let deferredInstallPrompt = null;
 
@@ -26,16 +27,64 @@ const App = (() => {
     }
   }
 
-  async function loadQuestions(subjectId) {
-    if (questionsCache[subjectId]) return questionsCache[subjectId];
+  function normalizeQuestion(q, subjectId, fallbackYear) {
+    return {
+      ...q,
+      subject: subjectId,
+      year: q.year || fallbackYear,
+      topic: q.topic || 'General',
+      explanation: q.explanation || ''
+    };
+  }
+
+  function normalizeQuestionGroups(data, subjectId) {
+    if (data && Array.isArray(data.years)) {
+      return data.years
+        .map(group => ({
+          year: Number(group.year),
+          questions: (group.questions || [])
+            .filter(q => q && q.question && Array.isArray(q.options) && q.options.length && q.answer)
+            .map(q => normalizeQuestion(q, subjectId, group.year))
+        }))
+        .filter(group => Number.isFinite(group.year))
+        .sort((a, b) => b.year - a.year);
+    }
+
+    const list = Array.isArray(data)
+      ? data
+      : data && Array.isArray(data.questions) ? data.questions : [];
+    const groups = new Map();
+
+    list
+      .filter(q => q && q.question && Array.isArray(q.options) && q.options.length && q.answer)
+      .forEach(q => {
+        const year = Number(q.year || new Date().getFullYear());
+        if (!groups.has(year)) groups.set(year, []);
+        groups.get(year).push(normalizeQuestion(q, subjectId, year));
+      });
+
+    return [...groups.entries()]
+      .map(([year, questions]) => ({ year, questions }))
+      .sort((a, b) => b.year - a.year);
+  }
+
+  async function loadQuestionGroups(subjectId) {
+    if (questionGroupsCache[subjectId]) return questionGroupsCache[subjectId];
     try {
       const res = await fetch(`data/questions/${subjectId}.json`);
       const data = await res.json();
-      questionsCache[subjectId] = data.questions || [];
-      return questionsCache[subjectId];
+      questionGroupsCache[subjectId] = normalizeQuestionGroups(data, subjectId);
+      return questionGroupsCache[subjectId];
     } catch {
       return [];
     }
+  }
+
+  async function loadQuestions(subjectId) {
+    if (questionsCache[subjectId]) return questionsCache[subjectId];
+    const groups = await loadQuestionGroups(subjectId);
+    questionsCache[subjectId] = groups.flatMap(group => group.questions);
+    return questionsCache[subjectId];
   }
 
   async function loadAllQuestions() {
@@ -104,8 +153,18 @@ const App = (() => {
 
   async function startExam() {
     if (!currentSubject) return;
-    const qs = await loadQuestions(currentSubject.id);
-    if (!qs.length) { UI.toast('No questions available yet for this subject.'); return; }
+    const groups = await loadQuestionGroups(currentSubject.id);
+    if (!groups.length) { UI.toast('No exam years available yet for this subject.'); return; }
+    UI.renderExamYears(currentSubject, groups);
+    UI.show('exam-years');
+  }
+
+  async function startExamYear(year) {
+    if (!currentSubject) return;
+    const groups = await loadQuestionGroups(currentSubject.id);
+    const group = groups.find(g => String(g.year) === String(year));
+    const qs = group ? group.questions : [];
+    if (!qs.length) { UI.toast(`No ${year} questions available yet.`); return; }
     Quiz.start(qs, 'exam', currentSubject.id, currentSubject.name);
     renderCurrentQuestion();
     UI.show('quiz');
@@ -131,7 +190,6 @@ const App = (() => {
   // ── ANSWER SELECTION ──
   function selectAnswer(optionText) {
     const result = Quiz.answer(optionText);
-    if (!result) return; // Already answered
     const mode = Quiz.getState().mode;
     if (mode !== 'exam') {
       UI.markSelectedOption(optionText, result.isCorrect);
@@ -176,9 +234,11 @@ const App = (() => {
     if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
       navigator.serviceWorker.controller.postMessage('REFRESH_DATA');
       questionsCache = {};
+      questionGroupsCache = {};
       UI.toast('🔄 Content refreshed!');
     } else {
       questionsCache = {};
+      questionGroupsCache = {};
       UI.toast('🔄 Cache cleared. Reloading...');
       setTimeout(() => location.reload(), 800);
     }
@@ -219,10 +279,16 @@ const App = (() => {
     UI.show(destination);
   }
 
+  function exitQuiz() {
+    const mode = Quiz.getState().mode;
+    Quiz.stopTimer();
+    UI.show(mode === 'exam' ? 'exam-years' : 'subject-detail');
+  }
+
   return {
-    init, openSubject, startPractice, startExam, startDaily,
+    init, openSubject, startPractice, startExam, startExamYear, startDaily,
     selectAnswer, nextQuestion, finishExam,
-    refreshContent, promptInstall, dismissInstall, goBack,
+    refreshContent, promptInstall, dismissInstall, goBack, exitQuiz,
     renderSubjectsScreen
   };
 })();

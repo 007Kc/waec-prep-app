@@ -390,6 +390,52 @@ h4 {
 }
 
 /* ── QUIZ SCREEN ── */
+.year-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0 20px 20px;
+}
+
+.year-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--warning);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.year-card:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.year-card:hover:not(:disabled) {
+  border-color: var(--warning);
+}
+
+.year-card.disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.year-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.year-count {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
 .quiz-meta {
   padding: 16px 20px 0;
   display: flex;
